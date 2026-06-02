@@ -1,17 +1,41 @@
-# firebase_auth_demo
+# Firebase Auth Demo (ITE 124)
 
-A new Flutter project.
+A starter Flutter project for the **Firebase Basics** lecture. The UI for the
+sign-in/sign-up screen and the home screen is already built. Your task in the
+lecture is to connect this app to your own Firebase project and wire up
+authentication.
 
-## Getting Started
+## Prerequisites
 
-This project is a starting point for a Flutter application.
+- Flutter SDK installed (`flutter --version` works)
+- A Google account (for the Firebase Console)
+- Node.js installed (`node --version`) — the Firebase CLI runs on it
+- An Android emulator, iOS simulator, or Chrome to run on
 
-A few resources to get you started if this is your first Flutter project:
+## Quick Start
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The login screen should appear. The buttons won't do anything yet — you'll
+connect them to Firebase during the lecture.
+
+## What you'll do in class
+
+1. Create a Firebase project and enable **Email/Password** authentication.
+2. Run `flutterfire configure` to generate `lib/firebase_options.dart`.
+3. Replace `lib/main.dart` with the Firebase-connected version.
+4. Implement the `_submit()` method in `lib/screens/auth_screen.dart`.
+
+## Project structure
+
+- `lib/main.dart` — app entry point (starter version is NOT yet connected to Firebase)
+- `lib/screens/auth_screen.dart` — sign-in / sign-up UI (the `_submit()` method is left empty for you)
+- `lib/screens/home_screen.dart` — the screen shown after a successful login
+
+## Important
+
+Do **not** commit your `lib/firebase_options.dart`. It is specific to your own
+Firebase project and is already listed in `.gitignore`.
